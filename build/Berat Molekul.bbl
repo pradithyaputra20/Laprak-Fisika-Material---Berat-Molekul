@@ -1,0 +1,447 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/apasortcite//global/global/global}
+    \entry{Copenhaver2024}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=bc3e6de243035b99b3c066e9899f9259}{%
+           family={Copenhaver},
+           familyi={C\bibinitperiod},
+           given={Katie},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e10052caddc78288e60c21f123807fcc}{%
+           family={Pennell},
+           familyi={P\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5274ae92ebdec8b64963a97c55b62e2}{%
+           family={Jain},
+           familyi={J\bibinitperiod},
+           given={Samyak},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cdce087a6880438e6335e660bdbb6118}{%
+           family={Russo},
+           familyi={R\bibinitperiod},
+           given={Paul\bibnamedelima S.},
+           giveni={P\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe2407a44e5e1cadb25712deaf3a62a8}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Prateek},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{619e2b057d286f0aa693c26d75fd0a13}
+      \strng{fullhash}{ff721a703a8304ca12619c58f7432f19}
+      \strng{fullhashraw}{ff721a703a8304ca12619c58f7432f19}
+      \strng{bibnamehash}{ff721a703a8304ca12619c58f7432f19}
+      \strng{authorbibnamehash}{ff721a703a8304ca12619c58f7432f19}
+      \strng{authornamehash}{619e2b057d286f0aa693c26d75fd0a13}
+      \strng{authorfullhash}{ff721a703a8304ca12619c58f7432f19}
+      \strng{authorfullhashraw}{ff721a703a8304ca12619c58f7432f19}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Chemical Education}
+      \field{number}{11}
+      \field{title}{Classic {Ubbelöhde} Intrinsic Viscosity Laboratory Exercise Made Simple and Fast}
+      \field{volume}{101}
+      \field{year}{2024}
+      \field{pages}{4952\bibrangedash 4958}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1021/acs.jchemed.4c00439
+      \endverb
+    \endentry
+    \entry{Gora2024}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e5f718695a0fd7948b8cb41c99056134}{%
+           family={Góra},
+           familyi={G\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bc31269897fde6f1d0f06591e5216821}{%
+           family={Gahleitner},
+           familyi={G\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60695f9aa79ecc3424bf8b4976e54e2b}{%
+           family={Grein},
+           familyi={G\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0a2708868924bec7c464cc36259e8281}
+      \strng{fullhash}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{fullhashraw}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{bibnamehash}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{authorbibnamehash}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{authornamehash}{0a2708868924bec7c464cc36259e8281}
+      \strng{authorfullhash}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{authorfullhashraw}{13dda909a2712294b9b0f201aaf0bb26}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Polymer Testing}
+      \field{title}{A novel approach for accurate determination of polyethylene and polypropylene content in polyolefin blends and recyclates by cross-fractionation chromatography}
+      \field{volume}{131}
+      \field{year}{2024}
+      \field{pages}{108351}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.polymertesting.2024.108351
+      \endverb
+    \endentry
+    \entry{Ndlovu2024}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=f57a15795e2b0efc214e1be85962d23b}{%
+           family={Ndlovu},
+           familyi={N\bibinitperiod},
+           given={Petronella\bibnamedelima Z.},
+           giveni={P\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9fdf3f9b6fec19a16ebb5c80f084082a}{%
+           family={Ndiripo},
+           familyi={N\bibinitperiod},
+           given={Anthony},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f9e0730796d6cbb6ecbabf6e74c74781}{%
+           family={Albrecht},
+           familyi={A\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d40cfe259102955e9fa1c186304ab00}{%
+           family={Pasch},
+           familyi={P\bibinitperiod},
+           given={Harald},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71dfbd82d2de62efeff86e3a94532ea9}{%
+           family={Lederer},
+           familyi={L\bibinitperiod},
+           given={Albena},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{758796fba160b1612b0e0917ac8ce1cc}
+      \strng{fullhash}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{fullhashraw}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{bibnamehash}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{authorbibnamehash}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{authornamehash}{758796fba160b1612b0e0917ac8ce1cc}
+      \strng{authorfullhash}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{authorfullhashraw}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Macromolecules}
+      \field{number}{9}
+      \field{title}{Nonlinear {Ziegler--Natta}-Homopolyethylene with Enhanced Crystallinity: Physical and Macromolecular Characteristics}
+      \field{volume}{57}
+      \field{year}{2024}
+      \field{pages}{4385\bibrangedash 4395}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1021/acs.macromol.4c00290
+      \endverb
+    \endentry
+    \entry{Young2011}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=c3785f7dcd492fd260c44240e3ef708d}{%
+           family={Young},
+           familyi={Y\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0cd696cc9e0397087a37c668008c5631}{%
+           family={Lovell},
+           familyi={L\bibinitperiod},
+           given={Peter\bibnamedelima A.},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Boca Raton}%
+      }
+      \list{publisher}{1}{%
+        {CRC Press}%
+      }
+      \strng{namehash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{fullhash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{fullhashraw}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{bibnamehash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{authorbibnamehash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{authornamehash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{authorfullhash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{authorfullhashraw}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{978-0-8493-3929-5}
+      \field{title}{Introduction to Polymers}
+      \field{year}{2011}
+      \verb{doi}
+      \verb 10.1201/9781439894156
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{Copenhaver2024}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=bc3e6de243035b99b3c066e9899f9259}{%
+           family={Copenhaver},
+           familyi={C\bibinitperiod},
+           given={Katie},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e10052caddc78288e60c21f123807fcc}{%
+           family={Pennell},
+           familyi={P\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5274ae92ebdec8b64963a97c55b62e2}{%
+           family={Jain},
+           familyi={J\bibinitperiod},
+           given={Samyak},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cdce087a6880438e6335e660bdbb6118}{%
+           family={Russo},
+           familyi={R\bibinitperiod},
+           given={Paul\bibnamedelima S.},
+           giveni={P\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe2407a44e5e1cadb25712deaf3a62a8}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Prateek},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{619e2b057d286f0aa693c26d75fd0a13}
+      \strng{fullhash}{ff721a703a8304ca12619c58f7432f19}
+      \strng{fullhashraw}{ff721a703a8304ca12619c58f7432f19}
+      \strng{bibnamehash}{ff721a703a8304ca12619c58f7432f19}
+      \strng{authorbibnamehash}{ff721a703a8304ca12619c58f7432f19}
+      \strng{authornamehash}{619e2b057d286f0aa693c26d75fd0a13}
+      \strng{authorfullhash}{ff721a703a8304ca12619c58f7432f19}
+      \strng{authorfullhashraw}{ff721a703a8304ca12619c58f7432f19}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Chemical Education}
+      \field{number}{11}
+      \field{title}{Classic {Ubbelöhde} Intrinsic Viscosity Laboratory Exercise Made Simple and Fast}
+      \field{volume}{101}
+      \field{year}{2024}
+      \field{pages}{4952\bibrangedash 4958}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1021/acs.jchemed.4c00439
+      \endverb
+    \endentry
+    \entry{Gora2024}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e5f718695a0fd7948b8cb41c99056134}{%
+           family={Góra},
+           familyi={G\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bc31269897fde6f1d0f06591e5216821}{%
+           family={Gahleitner},
+           familyi={G\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60695f9aa79ecc3424bf8b4976e54e2b}{%
+           family={Grein},
+           familyi={G\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0a2708868924bec7c464cc36259e8281}
+      \strng{fullhash}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{fullhashraw}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{bibnamehash}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{authorbibnamehash}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{authornamehash}{0a2708868924bec7c464cc36259e8281}
+      \strng{authorfullhash}{13dda909a2712294b9b0f201aaf0bb26}
+      \strng{authorfullhashraw}{13dda909a2712294b9b0f201aaf0bb26}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Polymer Testing}
+      \field{title}{A novel approach for accurate determination of polyethylene and polypropylene content in polyolefin blends and recyclates by cross-fractionation chromatography}
+      \field{volume}{131}
+      \field{year}{2024}
+      \field{pages}{108351}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.polymertesting.2024.108351
+      \endverb
+    \endentry
+    \entry{Ndlovu2024}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=f57a15795e2b0efc214e1be85962d23b}{%
+           family={Ndlovu},
+           familyi={N\bibinitperiod},
+           given={Petronella\bibnamedelima Z.},
+           giveni={P\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9fdf3f9b6fec19a16ebb5c80f084082a}{%
+           family={Ndiripo},
+           familyi={N\bibinitperiod},
+           given={Anthony},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f9e0730796d6cbb6ecbabf6e74c74781}{%
+           family={Albrecht},
+           familyi={A\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d40cfe259102955e9fa1c186304ab00}{%
+           family={Pasch},
+           familyi={P\bibinitperiod},
+           given={Harald},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71dfbd82d2de62efeff86e3a94532ea9}{%
+           family={Lederer},
+           familyi={L\bibinitperiod},
+           given={Albena},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{758796fba160b1612b0e0917ac8ce1cc}
+      \strng{fullhash}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{fullhashraw}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{bibnamehash}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{authorbibnamehash}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{authornamehash}{758796fba160b1612b0e0917ac8ce1cc}
+      \strng{authorfullhash}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \strng{authorfullhashraw}{55d0b3f0322b86f7751b1b6a87d413c0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Macromolecules}
+      \field{number}{9}
+      \field{title}{Nonlinear {Ziegler--Natta}-Homopolyethylene with Enhanced Crystallinity: Physical and Macromolecular Characteristics}
+      \field{volume}{57}
+      \field{year}{2024}
+      \field{pages}{4385\bibrangedash 4395}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1021/acs.macromol.4c00290
+      \endverb
+    \endentry
+    \entry{Young2011}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=c3785f7dcd492fd260c44240e3ef708d}{%
+           family={Young},
+           familyi={Y\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0cd696cc9e0397087a37c668008c5631}{%
+           family={Lovell},
+           familyi={L\bibinitperiod},
+           given={Peter\bibnamedelima A.},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Boca Raton}%
+      }
+      \list{publisher}{1}{%
+        {CRC Press}%
+      }
+      \strng{namehash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{fullhash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{fullhashraw}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{bibnamehash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{authorbibnamehash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{authornamehash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{authorfullhash}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \strng{authorfullhashraw}{276f55e4dd40eb50fa8bd6dde6cc2371}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{978-0-8493-3929-5}
+      \field{title}{Introduction to Polymers}
+      \field{year}{2011}
+      \verb{doi}
+      \verb 10.1201/9781439894156
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

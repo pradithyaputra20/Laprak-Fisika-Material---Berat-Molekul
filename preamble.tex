@@ -1,0 +1,80 @@
+\usepackage[top=2.5cm, bottom=2.5cm, left=3cm, right=2.5cm]{geometry}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{nopageno}
+\usepackage{setspace}
+\usepackage{amsmath}
+\usepackage{titlesec} 
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage{url}
+\usepackage{newtxtext,newtxmath}
+\usepackage{multicol}
+\usepackage[labelsep=period]{caption}
+\linespread{1.25}
+\usepackage{indentfirst}
+\usepackage{array}
+\usepackage{multicol}
+\usepackage{enumitem}
+\usepackage{longtable}
+
+
+%1. Paragraph setting
+\setlength{\parindent}{0.8 cm}
+\setstretch{1.25}
+
+\setlength{\columnsep}{10pt}
+
+\setlength{\parskip}{0pt}
+
+\titlespacing*{\section}
+{0pt}{0.4em}{0.3em}
+
+\titlespacing*{\subsection}
+{0pt}{0.2em}{0.2em}
+
+\usepackage{float}
+\usepackage[skip=4pt]{caption}
+\usepackage{titlesec}
+
+\setlength{\textfloatsep}{6pt}
+\setlength{\intextsep}{6pt}
+\setlength{\floatsep}{6pt}
+
+\titlespacing*{\section}
+{0pt}{8pt}{4pt}
+
+\setlist[enumerate]{
+	itemsep=2pt,
+	parsep=0pt,
+	topsep=0pt,
+	partopsep=0pt
+}
+
+
+
+%2. Figure and Table Setting
+\usepackage{tabularx}
+\renewcommand{\figurename}{Gambar}
+\renewcommand{\tablename}{Tabel}
+
+% --- Pengaturan Section (Polosan, tanpa huruf/nomor) ---
+\renewcommand{\thesection}{} % Menghilangkan penomoran section
+\titleformat{\section}
+{\normalfont\bfseries}{}{0pt}{} % Label dikosongkan, jarak 0pt
+
+% --- Pengaturan Subsection (Format: a. Judul) ---
+\renewcommand{\thesubsection}{\alph{subsection}.} % Menggunakan huruf kecil (a., b., c.)
+\titleformat{\subsection}
+{\normalfont\bfseries}{\thesubsection}{0.5em}{}
+
+\renewcommand{\thesubsubsection}{}
+\titleformat{\subsubsection}
+{\normalfont\bfseries}{}{0pt}{}
+
+\usepackage{csquotes} 
+\usepackage[style=apa,sortcites=true,sorting=nyt,backend=biber]{biblatex}
+\DeclareLanguageMapping{american}{american-apa} 
+\addbibresource{Pustaka.bib}
+\setlength{\bibitemsep}{0.0\baselineskip}

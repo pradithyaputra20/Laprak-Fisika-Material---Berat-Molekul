@@ -1,0 +1,388 @@
+\documentclass[a4paper, 12pt, floatintext]{article}
+\input{preamble}
+
+\begin{document}
+    \include{Cover}
+    \include{Abstract}
+
+\newpage
+\begin{multicols}{2}
+    \raggedcolumns
+
+    \section{PENDAHULUAN}
+
+    \subsection{Tujuan}
+    \begin{enumerate}
+        \item Menentukan viskositas larutan polistirena (PS) pada berbagai konsentrasi dalam pelarut toluena menggunakan viskosimeter Ostwald.
+        \item Menentukan viskositas spesifik dan viskositas reduksi larutan polistirena serta mengestimasi viskositas intrinsik melalui ekstrapolasi linear.
+        \item Menentukan berat molekul polistirena menggunakan hubungan empiris Mark--Houwink dan menganalisis keterbatasan fisik pengukurannya.
+    \end{enumerate}
+
+    \subsection{Dasar Teori}
+
+    Polimer merupakan makromolekul rantai panjang yang terbentuk dari perulangan unit monomer melalui ikatan kovalen. Karakteristik fisis makroskopik polimer, seperti kekuatan mekanik, temperatur transisi gelas, elastisitas, serta sifat reologi, sangat dipengaruhi oleh massa molekul rata-rata rantai tersebut \parencite{Young2011}. Karena proses polimerisasi menghasilkan distribusi panjang rantai yang bervariasi, berat molekul polimer dicirikan oleh beberapa nilai rata-rata statistik, antara lain berat molekul rata-rata jumlah ($M_n$), berat molekul rata-rata berat ($M_w$), dan berat molekul rata-rata viskositas ($M_v$).
+
+    Viskositas fluida menyatakan ukuran resistansi internal fluida terhadap deformasi geser ketika mengalir. Dalam larutan encer polimer, keberadaan rantai makromolekul polistirena yang terlarut di dalam pelarut organik seperti toluena menyebabkan hambatan hidrodinamik tambahan. Hal ini mengakibatkan viskositas larutan polimer ($\eta$) selalu lebih tinggi dibandingkan viskositas pelarut murni ($\eta^*$).
+
+    \subsubsection{Prinsip Viskosimeter Ostwald}
+
+    Pengukuran viskositas larutan encer lazim dilakukan menggunakan viskosimeter kapiler Ostwald \parencite{Copenhaver2024}. Fluida dialirkan melewati pipa kapiler vertikal di bawah pengaruh gaya gravitasi. Berdasarkan hukum Hagen--Poiseuille untuk aliran laminar melalui tabung silinder berjejari $r$ dan panjang $L$, laju volume aliran $V/t$ dinyatakan oleh
+    \begin{equation}
+        \frac{V}{t} = \frac{\pi \Delta P r^4}{8 \eta L},
+    \end{equation}
+    dengan $\Delta P = \rho g \bar{h}$ merupakan perbedaan tekanan hidrostatik cairan berketinggian rata-rata $\bar{h}$ dan rapat massa $\rho$.
+
+    Pada larutan polimer encer dengan konsentrasi rendah, rapat massa larutan praktis mendekati rapat massa pelarut murni ($\rho \approx \rho^*$). Dengan menggunakan volume ukur $V$ dan geometri kapiler yang identik, rasio viskositas larutan terhadap pelarut murni dapat disederhanakan menjadi perbandingan waktu alir fluida:
+    \begin{equation}
+        \frac{\eta}{\eta^*} \approx \frac{t}{t^*},
+    \end{equation}
+    sehingga viskositas larutan dihitung melalui
+    \begin{equation}
+        \eta \approx \eta^* \frac{t}{t^*},
+    \end{equation}
+    dengan $t$ adalah waktu alir larutan polimer dan $t^*$ adalah waktu alir pelarut murni.
+
+    \subsubsection{Parameter Viskositas Larutan}
+
+    Peningkatan fraksional viskositas akibat kehadiran rantai polimer didefinisikan sebagai viskositas spesifik ($\eta_{sp}$):
+    \begin{equation}
+        \eta_{sp} = \frac{\eta - \eta^*}{\eta^*} = \frac{t - t^*}{t^*}.
+    \end{equation}
+
+    Untuk mengeliminasi ketergantungan pada konsentrasi polimer, didefinisikan viskositas reduksi ($\eta_{red}$) sebagai rasio antara viskositas spesifik dan konsentrasi larutan $c$:
+    \begin{equation}
+        \eta_{red} = \frac{\eta_{sp}}{c}.
+    \end{equation}
+
+    Kapasitas rantai polimer terisolasi dalam meningkatkan viskositas medium tanpa adanya gangguan interaksi antarmolekul dinyatakan oleh viskositas intrinsik ($[\eta]$). Besaran $[\eta]$ diperoleh pada batas pengenceran tak terhingga ($c \to 0$):
+    \begin{equation}
+        [\eta] = \lim_{c \to 0} \frac{\eta_{sp}}{c} = \lim_{c \to 0} \eta_{red}.
+    \end{equation}
+
+    Dalam rentang larutan encer, ketergantungan $\eta_{red}$ terhadap konsentrasi didekati melalui persamaan linear Huggins:
+    \begin{equation}
+        \eta_{red} = [\eta] + k_H [\eta]^2 c,
+    \end{equation}
+    dengan $k_H$ adalah konstanta Huggins. Dalam analisis regresi linear sederhana, hubungan tersebut dituliskan sebagai
+    \begin{equation}
+        \eta_{red} = mc + b,
+    \end{equation}
+    di mana intersep sumbu ordinat $b$ merepresentasikan viskositas intrinsik $[\eta]$.
+
+    \subsubsection{Persamaan Mark--Houwink}
+
+    Hubungan antara viskositas intrinsik dan berat molekul polimer dirumuskan secara semi-empiris oleh Mark dan Houwink \parencite{Gora2024}:
+    \begin{equation}
+        [\eta] = K M^a,
+    \end{equation}
+    dengan $K$ dan $a$ adalah konstanta karakteristik untuk pasangan polimer dan pelarut tertentu pada temperatur eksperimen. Dari persamaan tersebut, berat molekul polimer dihitung melalui
+    \begin{equation}
+        M = \left(\frac{[\eta]}{K}\right)^{1/a}.
+    \end{equation}
+
+    Eksponen $a$ mencerminkan konformasi termodinamika rantai polimer di dalam pelarut \parencite{Ndlovu2024}. Untuk sistem polistirena dalam pelarut baik seperti toluena pada suhu ruang, nilai $a$ berkisar antara 0,70 hingga 0,75, yang menunjukkan konformasi kumparan acak mengembang (*expanded random coil*).
+
+    Secara konseptual, persamaan Mark--Houwink menghasilkan berat molekul rata-rata viskositas ($M_v$). Nilai $M_v$ umumnya terletak di antara $M_n$ dan $M_w$. Dalam modul praktikum, notasi $M_n$ digunakan sebagai label acuan kegiatan, namun secara metodologis interpretasi besaran yang dihasilkan adalah $M_v$, sehingga batasan polidispersitas polimer perlu dinyatakan secara ilmiah.
+
+    \section{ALAT DAN BAHAN}
+
+    \begin{enumerate}
+        \item Sampel polimer polistirena (PS).
+        \item Pelarut toluena murni teknis.
+        \item Tabung viskosimeter Ostwald.
+        \item Stopwatch digital dengan ketelitian 0,01 s.
+        \item Gelas ukur 10 mL dan 50 mL.
+        \item Tabung reaksi dan rak tabung.
+        \item Pipet ukur dan karet penghisap (*bulb filler*).
+    \end{enumerate}
+
+    \section{PROSEDUR EKSPERIMEN}
+
+    \begin{enumerate}
+        \item Peralatan viskosimeter Ostwald dan bejana kaca dibersihkan, dibilas dengan pelarut toluena, dan dikeringkan secara sempurna.
+        \item Larutan polistirena dibuat pada empat variasi konsentrasi dalam pelarut toluena, yaitu 0,5; 1,0; 1,5; dan 2,0 g/100 mL (masing-masing diberi kode sampel C1, C2, C3, dan C4).
+        \item Pelarut murni toluena dimasukkan ke dalam reservoir viskosimeter Ostwald dalam volume tertentu yang konstan.
+        \item Cairan toluena dihisap ke lengan kapiler hingga melewati garis batas atas tabung ukur.
+        \item Cairan dibiarkan mengalir turun di bawah gaya gravitasi. Waktu alir meniscus dari garis batas atas ke garis batas bawah dicatat menggunakan stopwatch sebagai $t^*$. Pengukuran diulang beberapa kali.
+        \item Pelarut murni dikeluarkan dari viskosimeter, kemudian alat dibilas dengan larutan polimer yang akan diuji.
+        \item Larutan polistirena C1 dimasukkan ke dalam viskosimeter dengan volume yang sama, dan waktu alirnya dicatat sebagai $t_1$.
+        \item Prosedur diulangi secara berturut-turut untuk larutan C2, C3, dan C4 guna memperoleh waktu alir $t_2, t_3,$ dan $t_4$.
+        \item Viskositas larutan, viskositas spesifik, dan viskositas reduksi dihitung untuk masing-masing konsentrasi.
+        \item Kurva viskositas reduksi terhadap konsentrasi diplot dan diekstrapolasikan ke konsentrasi nol untuk memperoleh viskositas intrinsik $[\eta]$.
+        \item Berat molekul polistirena dihitung menggunakan persamaan Mark--Houwink.
+    \end{enumerate}
+
+    \section{DATA HASIL PENGAMATAN}
+
+    Data eksperimen diperoleh dari pengukuran waktu alir toluena murni dan larutan polistirena C1 hingga C4 dengan 9 kali pengulangan pada temperatur ruang 27,5 $^\circ$C. Viskositas toluena murni pada kondisi eksperimen adalah $\eta^* = 0{,}000558$ Pa$\cdot$s ($5{,}58 \times 10^{-4}$ kg$\cdot$m$^{-1}\cdot$s$^{-1}$). Nilai konstanta Mark--Houwink yang tercantum pada pedoman adalah $K = 0{,}012$ mL/g dan $a = 0{,}71$.
+
+    \begin{table}[H]
+        \centering
+        \caption{Data mentah waktu alir pelarut dan larutan PS}
+        \label{tab:data-mentah}
+        \resizebox{\linewidth}{!}{
+        \begin{tabular}{cccccc}
+            \toprule
+            Ulangan & Pelarut (s) & C1 (s) & C2 (s) & C3 (s) & C4 (s)\\
+            \midrule
+            1 & 7,09 & 7,64 & 8,48 & 13,56 & 22,25\\
+            2 & 7,40 & 7,73 & 8,55 & 13,39 & 22,16\\
+            3 & 7,07 & 7,28 & 8,55 & 13,43 & 21,89\\
+            4 & 8,28 & 7,97 & 8,77 & 13,33 & 22,11\\
+            5 & 8,12 & 7,92 & 9,63 & 13,34 & 22,35\\
+            6 & 8,28 & 8,03 & 8,90 & 13,41 & 22,75\\
+            7 & 12,62 & 7,72 & 8,82 & 13,38 & 22,32\\
+            8 & 12,33 & 7,88 & 8,94 & 13,25 & 22,22\\
+            9 & 12,54 & 7,73 & 9,01 & 13,38 & 22,43\\
+            \midrule
+            Rerata (1--3) & 7,19 $\pm$ 0,19 & 7,55 $\pm$ 0,24 & 8,53 $\pm$ 0,04 & 13,46 $\pm$ 0,09 & 22,10 $\pm$ 0,19\\
+            Rerata (Semua) & 9,30 $\pm$ 2,44 & 7,77 $\pm$ 0,22 & 8,85 $\pm$ 0,35 & 13,39 $\pm$ 0,08 & 22,28 $\pm$ 0,24\\
+            \bottomrule
+        \end{tabular}}
+    \end{table}
+
+    Pada data pelarut murni, pengulangan 1--3 memiliki waktu alir rata-rata sebesar $7{,}1867$ s yang konsisten memenuhi kriteria fisis $t^* < t_1$. Sebaliknya, pengulangan 7--9 melonjak hingga sekitar 12,5 s akibat perubahan kondisi kapiler atau residu viskosimeter. Oleh karena itu, baseline waktu alir pelarut murni yang representatif secara fisik diambil dari pengulangan 1--3 ($t^* = 7{,}1867$ s).
+
+    Tabel~\ref{tab:hasil-kalkulasi} menyajikan rekapitulasi nilai konsentrasi, waktu alir rerata, viskositas larutan, viskositas spesifik, serta viskositas reduksi yang dihitung dari data pengukuran.
+
+    \begin{table}[H]
+        \centering
+        \caption{Rekapitulasi perhitungan viskositas polistirena}
+        \label{tab:hasil-kalkulasi}
+        \resizebox{\linewidth}{!}{
+        \begin{tabular}{cccccc}
+            \toprule
+            Sampel & $c$ (g/dL) & $t$ (s) & $\eta$ ($10^{-4}$ Pa$\cdot$s) & $\eta_{sp}$ & $\eta_{red}$ (dL/g)\\
+            \midrule
+            Pelarut & 0,0 & 7,19 $\pm$ 0,19 & 5,580 & 0,0000 & --\\
+            C1 & 0,5 & 7,77 $\pm$ 0,22 & 6,030 & 0,0807 & 0,1614\\
+            C2 & 1,0 & 8,85 $\pm$ 0,35 & 6,872 & 0,2314 & 0,2314\\
+            C3 & 1,5 & 13,39 $\pm$ 0,08 & 10,393 & 0,8626 & 0,5750\\
+            C4 & 2,0 & 22,28 $\pm$ 0,24 & 17,297 & 2,0996 & 1,0498\\
+            \bottomrule
+        \end{tabular}}
+    \end{table}
+
+    \section{ANALISIS DATA}
+
+    \subsection{Perhitungan Viskositas Larutan}
+
+    Viskositas larutan polistirena dihitung menggunakan rasio waktu alir terhadap pelarut murni. Sebagai contoh, untuk larutan C1 ($c = 0{,}5$ g/100 mL):
+    \begin{equation}
+        \begin{aligned}
+            \eta_1 &= \eta^* \frac{t_1}{t^*}\\
+            &= (5{,}58 \times 10^{-4}\text{ Pa}\cdot\text{s}) \times \frac{7{,}7667\text{ s}}{7{,}1867\text{ s}}\\
+            &= 6{,}0302 \times 10^{-4}\text{ Pa}\cdot\text{s}.
+        \end{aligned}
+    \end{equation}
+
+    Untuk larutan C2, C3, dan C4, perhitungan menghasilkan berturut-turut $6{,}8716 \times 10^{-4}$, $10{,}3933 \times 10^{-4}$, dan $17{,}2969 \times 10^{-4}$ Pa$\cdot$s.
+
+    \subsection{Perhitungan Viskositas Spesifik dan Reduksi}
+
+    Viskositas spesifik untuk larutan C1 dihitung melalui
+    \begin{equation}
+        \eta_{sp,1} = \frac{7{,}7667 - 7{,}1867}{7{,}1867} = 0{,}0807.
+    \end{equation}
+
+    Viskositas reduksi dalam satuan dL/g (100 mL/g) diperoleh dengan membagi viskositas spesifik terhadap konsentrasi:
+    \begin{equation}
+        \eta_{red,1} = \frac{0{,}0807}{0{,}5\text{ g/dL}} = 0{,}1614\text{ dL/g}.
+    \end{equation}
+
+    Dalam satuan mL/g, nilai tersebut setara dengan $16{,}1410$ mL/g karena $1\text{ dL/g} = 100\text{ mL/g}$. Dengan prosedur yang sama, diperoleh viskositas reduksi untuk C2, C3, dan C4 masing-masing sebesar $0{,}2314$, $0{,}5750$, dan $1{,}0498$ dL/g ($23{,}14$, $57{,}50$, dan $104{,}98$ mL/g).
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=\linewidth]{Images/Grafik_Waktu_Alir_PS.png}
+        \caption{Grafik pengaruh konsentrasi polistirena terhadap waktu alir viskosimeter Ostwald.}
+        \label{fig:waktu-alir}
+    \end{figure}
+
+    Gambar~\ref{fig:waktu-alir} menunjukkan bahwa waktu alir fluida meningkat secara non-linear terhadap pertambahan konsentrasi polistirena. Pada konsentrasi rendah ($c \le 1{,}0$ g/dL), peningkatan waktu alir berlangsung perlahan, namun meningkat tajam pada konsentrasi $1{,}5$ dan $2{,}0$ g/dL.
+
+    \subsection{Regresi Linear dan Viskositas Intrinsik}
+
+    Regresi linear terhadap keempat titik konsentrasi ($0{,}5$; $1{,}0$; $1{,}5$; dan $2{,}0$ g/dL) disajikan pada Gambar~\ref{fig:viskositas-reduksi}. Persamaan garis regresi yang diperoleh adalah
+    \begin{equation}
+        \eta_{red} = 0{,}6017 c - 0{,}2478\text{ dL/g},
+    \end{equation}
+    dengan koefisien determinasi $R^2 = 0{,}9152$.
+
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=\linewidth]{Images/Grafik_Viskositas_Reduksi.png}
+        \caption{Grafik viskositas reduksi terhadap konsentrasi polistirena beserta garis regresi linear.}
+        \label{fig:viskositas-reduksi}
+    \end{figure}
+
+    Dari persamaan regresi 4 titik tersebut, intersep pada sumbu ordinat menghasilkan nilai negatif, yaitu $b = -0{,}2478$ dL/g ($-24{,}78$ mL/g). Intersep bernilai negatif terjadi karena kurva eksperimen melengkung ke atas pada konsentrasi semipekat ($c \ge 1{,}5$ g/dL), sehingga kemiringan garis regresi global menjadi terlalu curam ($m = 0{,}6017$).
+
+    Berdasarkan teori reologi polimer, ekstrapolasi $[\eta]$ hanya valid pada regime encer di mana rantai polimer terisolasi. Apabila regresi dibatasi pada dua titik konsentrasi terencer (C1 dan C2), diperoleh persamaan garis:
+    \begin{equation}
+        \eta_{red} = 0{,}1401 c + 0{,}0914\text{ dL/g},
+    \end{equation}
+    yang menghasilkan viskositas intrinsik positif sebesar
+    \begin{equation}
+        [\eta] = 0{,}0914\text{ dL/g} = 9{,}1373\text{ mL/g}.
+    \end{equation}
+
+    \subsection{Penentuan Berat Molekul Mark--Houwink}
+
+    Dengan mensubstitusikan viskositas intrinsik regime encer $[\eta] = 9{,}1373$ mL/g serta konstanta $K = 0{,}012$ mL/g dan $a = 0{,}71$ ke dalam persamaan Mark--Houwink, diperoleh estimasi berat molekul polistirena:
+    \begin{equation}
+        \begin{aligned}
+            M &= \left(\frac{[\eta]}{K}\right)^{1/a}\\
+              &= \left(\frac{9{,}1373\text{ mL/g}}{0{,}012\text{ mL/g}}\right)^{1 / 0{,}71}\\
+              &= (761{,}4417)^{1{,}4085}\\
+              &= 11.445{,}71\text{ g/mol}.
+        \end{aligned}
+    \end{equation}
+
+    Hasil tersebut menunjukkan estimasi berat molekul rata-rata viskositas polistirena sekitar $11{,}45$ kg/mol ($11.446$ g/mol).
+
+    \section{PEMBAHASAN}
+
+    Eksperimen penentuan berat molekul polistirena dalam pelarut toluena telah dilaksanakan menggunakan viskosimeter Ostwald. Prosedur didasarkan pada pengukuran waktu alir gravitasi melalui kapiler sempit. Dari data pengamatan pada Tabel~\ref{tab:data-mentah}, terlihat bahwa waktu alir larutan bertambah seiring bertambahnya konsentrasi polistirena, dari $7{,}77$ s pada konsentrasi $0{,}5$ g/100 mL hingga $22{,}28$ s pada konsentrasi $2{,}0$ g/100 mL.
+
+    Peningkatan waktu alir tersebut berbanding lurus dengan peningkatan viskositas larutan. Pada konsentrasi yang semakin tinggi, jumlah rantai makromolekul polistirena per satuan volume pelarut meningkat secara signifikan. Rantai polimer yang terlarut membentuk konformasi acak terlarut (*solvated polymer coils*) yang menyerap energi disipasi gesekan saat cairan bergerak melintasi dinding kapiler. Akibatnya, hambatan hidrodinamik fluida membesar dan laju aliran menurun.
+
+    Viskositas spesifik ($\eta_{sp}$) mencatat kenaikan dari $0{,}0807$ pada C1 menjadi $2{,}0996$ pada C4. Kenaikan viskositas spesifik yang melebihi $2{,}0$ pada konsentrasi $2{,}0$ g/100 mL mengindikasikan bahwa larutan telah melampaui batas regime sangat encer (*dilute regime*). Dalam reologi polimer, batas regime encer ditandai oleh kondisi di mana volume hidrodinamik kumparan rantai polimer belum saling tumpang tindih ($c < c^*$, dengan $c^*$ adalah konsentrasi tumpang tindih kritis). Ketika konsentrasi mencapai $1{,}5$ dan $2{,}0$ g/dL, kumparan polistirena mulai bersentuhan dan saling terjerat (*chain entanglement*), sehingga hambatan geser meningkat secara non-linear.
+
+    Fenomena transisi ke regime semipekat tersebut secara jelas tampak pada kurva viskositas reduksi (Gambar~\ref{fig:viskositas-reduksi}). Nilai $\eta_{red}$ hanya naik perlahan dari $0{,}1614$ ke $0{,}2314$ dL/g antara $c = 0{,}5$ dan $1{,}0$ g/dL (kemiringan lokal $0{,}14$ dL$^2$/g$^2$), namun melonjak tajam menjadi $0{,}5750$ dan $1{,}0498$ dL/g pada konsentrasi $1{,}5$ dan $2{,}0$ g/dL (kemiringan lokal mendekati $0{,}95$ dL$^2$/g$^2$). Kelengkungan ke atas (*upward curvature*) ini mengakibatkan garis regresi linear yang dipaksakan melewati keempat titik data menghasilkan kemiringan global yang terlalu curam ($m = 0{,}6017$). Akibat kemiringan yang curam tersebut, ekstrapolasi garis balik ke sumbu vertikal ($c = 0$) memotong ordinat pada nilai negatif ($b = -0{,}2478$ dL/g).
+
+    Secara fisik, viskositas intrinsik tidak dapat bernilai negatif karena keberadaan molekul polimer terisolasi selalu memberikan kontribusi positif terhadap viskositas pelarut murni menurut teori hidrodinamika Einstein. Oleh karena itu, intersep negatif pada regresi 4 titik menjadi bukti eksperimental bahwa rentang konsentrasi $1{,}5\text{--}2{,}0$ g/100 mL telah keluar dari batas linearitas persamaan Huggins. Ketika analisis dibatasi pada regime encer (C1 dan C2), diperoleh intersep positif $[\eta] = 0{,}0914$ dL/g ($9{,}1373$ mL/g), yang memberikan nilai berat molekul $M_v \approx 11.445{,}71$ g/mol ($11{,}45$ kg/mol). Nilai berat molekul ini realistis untuk oligomer polistirena standar yang umum digunakan dalam praktikum laboratorium.
+
+    Pemeriksaan terhadap data pelarut murni pada Tabel~\ref{tab:data-mentah} juga memperlihatkan adanya variasi pada pengulangan 7--9 ($t^* \approx 12{,}5$ s) dibandingkan pengulangan 1--3 ($t^* \approx 7{,}19$ s). Lonjakan waktu alir pada pelarut murni tersebut kemungkinan diakibatkan oleh adanya kontaminasi partikel kecil pada kapiler, terbentuknya gelembung mikro di dalam pipa ukur, atau penurunan temperatur lingkungan saat sesi akhir pengukuran. Jika waktu alir pelarut yang terlalu tinggi digunakan sebagai acuan, maka nilai viskositas spesifik larutan encer akan terhitung negatif, yang tidak memenuhi prinsip konservasi momentum fluida. Oleh karena itu, pemilihan baseline pengulangan 1--3 merupakan tindakan koreksi data yang tepat secara metodologis.
+
+    Sumber ketidakpastian lain yang berkontribusi dalam eksperimen ini mencakup:
+    \begin{enumerate}
+        \item Waktu reaksi pengamat saat menekan stopwatch ketika meniscus cairan melintasi garis batas atas dan bawah viskosimeter.
+        \item Fluktuasi temperatur selama pengukuran yang dapat mempengaruhi viskositas pelarut volatil seperti toluena.
+        \item Asumsi kesamaan massa jenis larutan dan pelarut ($\rho \approx \rho^*$) yang mulai menyimpang ringan pada konsentrasi polimer yang lebih pekat.
+    \end{enumerate}
+
+    \section{KESIMPULAN}
+
+    \begin{enumerate}
+        \item Viskositas larutan polistirena dalam pelarut toluena meningkat seiring bertambahnya konsentrasi polimer, yaitu berturut-turut $6{,}0302 \times 10^{-4}$ Pa$\cdot$s (C1, 0,5 g/dL); $6{,}8716 \times 10^{-4}$ Pa$\cdot$s (C2, 1,0 g/dL); $10{,}3933 \times 10^{-4}$ Pa$\cdot$s (C3, 1,5 g/dL); dan $17{,}2969 \times 10^{-4}$ Pa$\cdot$s (C4, 2,0 g/dL) relatif terhadap viskositas toluena murni $5{,}5800 \times 10^{-4}$ Pa$\cdot$s.
+        \item Viskositas reduksi larutan meningkat dari $0{,}1614$ dL/g pada C1 hingga $1{,}0498$ dL/g pada C4. Regresi linear terhadap keseluruhan konsentrasi menghasilkan intersep negatif ($-0{,}2478$ dL/g) akibat tumpang tindih rantai polimer pada konsentrasi semipekat. Ekstrapolasi linear pada regime encer (C1 dan C2) menghasilkan estimasi viskositas intrinsik positif $[\eta] = 0{,}0914$ dL/g ($9{,}1373$ mL/g).
+        \item Berat molekul rata-rata viskositas polistirena yang ditentukan melalui hubungan Mark--Houwink adalah $M_v = 11.445{,}71$ g/mol ($11{,}45$ kg/mol), yang merepresentasikan fraksi polistirena rantai pendek. Metode viskositas kapiler terbukti efektif dengan syarat analisis ekstrapolasi dibatasi pada regime larutan encer.
+    \end{enumerate}
+
+    \printbibliography[title={DAFTAR PUSTAKA}]
+
+\end{multicols}
+
+\onecolumn
+
+\newpage
+\begin{center}
+    \section*{LAMPIRAN}
+\end{center}
+
+\appendix
+
+\captionsetup[figure]{
+    name=Gambar,
+    labelsep=colon,
+    font={it},
+    labelfont={bf,it}
+}
+
+\renewcommand{\thefigure}{A\arabic{figure}}
+\setcounter{figure}{0}
+
+\subsection*{Lampiran A: Dokumentasi dan Skema Instrumen Viskosimeter Ostwald}
+
+Eksperimen penentuan berat molekul polistirena menggunakan instrumen viskosimeter kapiler Ostwald tipe vertikal. Gambar~\ref{fig:lampiran-skema} memperlihatkan skema konstruksi fisis dan prinsip kerja instrumen tersebut.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.38\textwidth]{Images/Skema_Viskosimeter_Ostwald.png}
+    \caption{Skema prinsip kerja dan bagian utama tabung viskosimeter Ostwald.}
+    \label{fig:lampiran-skema}
+\end{figure}
+
+\noindent Bagian-bagian fungsional utama dari viskosimeter Ostwald yang digunakan meliputi:
+\begin{enumerate}
+    \item \textbf{Lengan Masuk (Tabung Lebar):} Digunakan untuk memasukkan pelarut murni toluena dan larutan polistirena ke dalam reservoir bawah.
+    \item \textbf{Reservoir Bawah:} Bejana penampung cairan di bagian dasar yang menjamin volume fluida awal mencukupi sebelum dihisap ke lengan kapiler.
+    \item \textbf{Pipa Kapiler Vertikal:} Saluran sempit dengan radius $r$ dan panjang $L$ terkalibrasi di mana fluida mengalami aliran laminar dengan profil kecepatan parabolik.
+    \item \textbf{Bola Ukur Atas (Measuring Bulb):} Ruang ukur dengan volume tetap $V$ yang membatasi massa fluida yang mengalir selama pengujian.
+    \item \textbf{Garis Batas Atas ($m_1$) dan Bawah ($m_2$):} Tanda visual terukir pada dinding kaca yang menjadi acuan pengaktifan dan penghentian stopwatch digital saat meniscus cairan melintas di bawah gaya berat.
+\end{enumerate}
+
+\newpage
+\subsection*{Lampiran B: Perhitungan Analitis Terperinci}
+
+Berikut disajikan contoh substitusi numerik lengkap untuk setiap besaran fisis yang dihitung dari data eksperimen:
+
+\begin{enumerate}[itemsep=4pt, topsep=2pt, parsep=0pt]
+    \item \textbf{Viskositas Larutan Polistirena ($C1 = 0{,}5\text{ g/100 mL}$):}\\
+    Diketahui waktu alir pelarut $t^* = 7{,}1867\text{ s}$, waktu alir larutan $t_1 = 7{,}7667\text{ s}$, dan viskositas pelarut murni $\eta^* = 5{,}5800 \times 10^{-4}\text{ Pa}\cdot\text{s}$:
+    \begin{equation*}
+        \eta_1 = \eta^* \left(\frac{t_1}{t^*}\right) = (5{,}5800 \times 10^{-4}\text{ Pa}\cdot\text{s}) \times \left(\frac{7{,}7667\text{ s}}{7{,}1867\text{ s}}\right) = 6{,}0302 \times 10^{-4}\text{ Pa}\cdot\text{s}.
+    \end{equation*}
+
+    \item \textbf{Viskositas Spesifik ($C1$):}
+    \begin{equation*}
+        \eta_{sp,1} = \frac{\eta_1 - \eta^*}{\eta^*} = \frac{t_1 - t^*}{t^*} = \frac{7{,}7667\text{ s} - 7{,}1867\text{ s}}{7{,}1867\text{ s}} = \frac{0{,}5800\text{ s}}{7{,}1867\text{ s}} = 0{,}0807.
+    \end{equation*}
+
+    \item \textbf{Viskositas Reduksi ($C1$):}\\
+    Untuk konsentrasi $c_1 = 0{,}5\text{ g/100 mL} = 0{,}5\text{ g/dL} = 0{,}005\text{ g/mL}$:
+    \begin{equation*}
+        \begin{aligned}
+            \eta_{red,1}\text{ (dL/g)} &= \frac{\eta_{sp,1}}{c_1} = \frac{0{,}0807}{0{,}5\text{ g/dL}} = 0{,}1614\text{ dL/g},\\
+            \eta_{red,1}\text{ (mL/g)} &= \frac{\eta_{sp,1}}{c_{1,\text{mL}}} = \frac{0{,}0807}{0{,}005\text{ g/mL}} = 16{,}1410\text{ mL/g}.
+        \end{aligned}
+    \end{equation*}
+
+    \item \textbf{Gradien dan Intersep Ekstrapolasi Regime Encer ($C1$ dan $C2$):}\\
+    Pada konsentrasi $c_1 = 0{,}5\text{ g/dL}$ ($\eta_{red,1} = 0{,}1614\text{ dL/g}$) dan $c_2 = 1{,}0\text{ g/dL}$ ($\eta_{red,2} = 0{,}2314\text{ dL/g}$):
+    \begin{equation*}
+        \begin{aligned}
+            m &= \frac{0{,}2314 - 0{,}1614}{1{,}0 - 0{,}5} = \frac{0{,}0700}{0{,}5} = 0{,}1401\text{ dL}^2/\text{g}^2,\\
+            b &= 0{,}1614 - (0{,}1401 \times 0{,}5) = 0{,}0914\text{ dL/g} = 9{,}1373\text{ mL/g}.
+        \end{aligned}
+    \end{equation*}
+    Intersep $b$ merepresentasikan viskositas intrinsik $[\eta] = 9{,}1373\text{ mL/g}$.
+
+    \item \textbf{Penentuan Berat Molekul Menurut Persamaan Mark--Houwink:}\\
+    Dengan konstanta Mark--Houwink $K = 0{,}012\text{ mL/g}$ dan eksponen $a = 0{,}71$:
+    \begin{equation*}
+        M = \left(\frac{[\eta]}{K}\right)^{1/a} = \left(\frac{9{,}1373\text{ mL/g}}{0{,}012\text{ mL/g}}\right)^{1 / 0{,}71} = (761{,}4417)^{1{,}40845} = 11.445{,}71\text{ g/mol}.
+    \end{equation*}
+\end{enumerate}
+
+\newpage
+\subsection*{Lampiran C: Dokumentasi Pelaksanaan Eksperimen}
+
+Dokumentasi berikut memperlihatkan tahapan preparasi sampel dan penyiapan larutan polistirena dalam pelarut toluena di Laboratorium Fisika Material, Departemen Fisika, Universitas Airlangga.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=6.2cm]{Images/Dokumentasi_Penuangan_Toluena.jpg}
+    \caption{Preparasi pelarut toluena serta perangkat viskosimeter Ostwald dan \textit{bulb filler} di meja praktikum.}
+    \label{fig:doc-toluena}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Images/Dokumentasi_Penimbangan_PS_1.jpg}
+        \caption{Penimbangan massa polistirena menggunakan neraca analitik digital ($0{,}0530$ g).}
+        \label{fig:doc-timbang1}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Images/Dokumentasi_Penimbangan_PS_2.jpg}
+        \caption{Penimbangan massa polistirena pada variasi massa berikutnya ($0{,}1081$ g).}
+        \label{fig:doc-timbang2}
+    \end{minipage}
+\end{figure}
+
+\end{document}
